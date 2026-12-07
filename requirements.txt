@@ -1,0 +1,15 @@
+requests
+beautifulsoup4
+playwright
+numpy
+sentence-transformers
+chromadb
+langchain
+langchain-core
+langchain-text-splitters
+langchain-chroma
+langchain-huggingface
+langchain-groq
+groq
+streamlit
+python-dotenv
